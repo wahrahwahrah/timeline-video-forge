@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Crack check — Shorts demo",
+    "preset": "shorts-vertical"
+  },
+  "clips": [
+    {
+      "id": "hook",
+      "type": "image",
+      "source": "assets/scene_tower.jpg",
+      "duration": 3.0,
+      "transition_in": {
+        "type": "fade",
+        "duration": 0.3
+      },
+      "ken_burns": {
+        "from": {
+          "zoom": 1.05,
+          "x": 0.5,
+          "y": 0.35
+        },
+        "to": {
+          "zoom": 1.22,
+          "x": 0.5,
+          "y": 0.45
+        },
+        "easing": "ease-out"
+      },
+      "titles": [
+        {
+          "text": "외벽 균열,\n눈으로 보이시나요?",
+          "position": "top",
+          "start": 0.2,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "type": "image",
+      "source": "assets/scene_wall.jpg",
+      "duration": 3.6,
+      "transition_in": {
+        "type": "wipe",
+        "duration": 0.35,
+        "direction": "up"
+      },
+      "ken_burns": {
+        "from": {
+          "zoom": 1.25,
+          "x": 0.4,
+          "y": 0.3
+        },
+        "to": {
+          "zoom": 1.38,
+          "x": 0.58,
+          "y": 0.62
+        },
+        "easing": "ease-in-out"
+      },
+      "titles": [
+        {
+          "text": "0.5 mm",
+          "position": "top",
+          "start": 0.5,
+          "end": 3.0
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "gradient",
+      "colors": [
+        "#0B1220",
+        "#0EA5E9"
+      ],
+      "angle": 180,
+      "duration": 2.2,
+      "transition_in": {
+        "type": "wipe",
+        "duration": 0.35,
+        "direction": "up"
+      },
+      "titles": [
+        {
+          "text": "지금 점검받으세요",
+          "position": "center"
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.4,
+      "end": 2.7,
+      "text": "드론으로 5분 만에 확인합니다"
+    },
+    {
+      "start": 3.5,
+      "end": 6.2,
+      "text": "균열 폭 0.5 mm, 등급 B"
+    },
+    {
+      "start": 6.3,
+      "end": 8.0,
+      "text": "프로필 링크로 문의하세요"
+    }
+  ],
+  "audio": {
+    "bgm": "assets/bgm.wav",
+    "volume": 0.7,
+    "fade_in": 0.3,
+    "fade_out": 0.8,
+    "loop": true
+  }
+}

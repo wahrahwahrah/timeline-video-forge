@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Launch — square demo",
+    "preset": "product-launch"
+  },
+  "clips": [
+    {
+      "id": "hero",
+      "type": "gradient",
+      "colors": [
+        "#111827",
+        "#4C1D95",
+        "#A78BFA"
+      ],
+      "angle": 135,
+      "duration": 3.0,
+      "transition_in": {
+        "type": "fade",
+        "duration": 0.4
+      },
+      "titles": [
+        {
+          "text": "Launch Day",
+          "subtext": "a new inspection pipeline",
+          "position": "center"
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "type": "image",
+      "source": "assets/scene_wall.jpg",
+      "duration": 3.2,
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 0.5
+      },
+      "ken_burns": {
+        "from": {
+          "zoom": 1.1,
+          "x": 0.45,
+          "y": 0.4
+        },
+        "to": {
+          "zoom": 1.25,
+          "x": 0.55,
+          "y": 0.55
+        },
+        "easing": "ease-in-out"
+      },
+      "titles": [
+        {
+          "text": "±0.1 mm precision",
+          "position": "lower-third"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "gradient",
+      "colors": [
+        "#0A0A0B",
+        "#1E1B4B"
+      ],
+      "angle": 180,
+      "duration": 2.6,
+      "transition_in": {
+        "type": "fade",
+        "duration": 0.4
+      },
+      "titles": [
+        {
+          "text": "Available now",
+          "position": "center"
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.4,
+      "end": 2.7,
+      "text": "Meet the inspection pipeline."
+    },
+    {
+      "start": 3.4,
+      "end": 5.9,
+      "text": "Crack widths with honest error bars."
+    },
+    {
+      "start": 6.1,
+      "end": 7.85,
+      "text": "Links in the description."
+    }
+  ],
+  "audio": {
+    "bgm": "assets/bgm.wav",
+    "volume": 0.65,
+    "fade_in": 0.4,
+    "fade_out": 1.0,
+    "loop": true
+  }
+}

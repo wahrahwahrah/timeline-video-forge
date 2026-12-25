@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeline-video-forge"
+version = "0.1.0"
+description = "Deterministic code-driven video renderer: a declarative JSON/HTML timeline spec (scenes, Ken Burns, transitions, subtitles, endcard, BGM) rendered to MP4 with FFmpeg, plus subtitle CPS/safe-zone audit, edit diff with partial re-render hints, storyboard contact sheets and an offline HTML timeline previewer."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Seokjong Yoon", email = "john26125423@gmail.com" }]
+keywords = ["video", "timeline", "renderer", "ffmpeg", "subtitles", "ken-burns", "storyboard", "agents", "shorts", "showreel"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Video :: Non-Linear Editor",
+]
+dependencies = [
+    "Pillow>=9.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+forge = "timeline_video_forge.cli:main"
+timeline-video-forge = "timeline_video_forge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["timeline_video_forge*"]
+
+[tool.setuptools.package-data]
+timeline_video_forge = ["templates/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

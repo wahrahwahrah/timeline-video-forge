@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HTML data-clip timeline demo</title>
+</head>
+<body>
+<div data-title="HTML data-clip timeline demo" data-preset="drone-showreel"
+     data-bgm="assets/bgm.wav" data-bgm-volume="0.7" data-bgm-fade-in="0.5" data-bgm-fade-out="1.0">
+  <section data-clip="image" data-id="bridge" data-src="assets/scene_bridge.jpg" data-duration="3.5"
+           data-transition-in="fade:0.5" data-ken-burns="1.0,0.5,0.5;1.15,0.56,0.54;ease-in-out"
+           data-title="Bridge sweep" data-title-position="lower-third" data-title-start="0.4" data-title-end="3.0">
+    <p data-subtitle data-start="0.4" data-end="3.2">HTML markup becomes one timeline spec.</p>
+  </section>
+  <section data-clip="image" data-id="wall" data-src="assets/scene_wall.jpg" data-duration="3.5"
+           data-transition-in="crossfade:0.5" data-ken-burns="1.05,0.4,0.3;1.25,0.6,0.65;ease-out"
+           data-title="Crack 0.5 mm" data-title-position="top" data-title-start="0.5" data-title-end="3.0">
+    <p data-subtitle data-start="3.4" data-end="6.0">Relative times inside each clip.</p>
+  </section>
+  <section data-clip="endcard" data-id="endcard" data-duration="2.5" data-title="THANK YOU"
+           data-subtitle="your.link/contact" data-logo="assets/logo.png" data-transition-in="fade:0.4"></section>
+</div>
+</body>
+</html>

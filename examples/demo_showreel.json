@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Bridge & wall inspection — demo showreel",
+    "preset": "drone-showreel"
+  },
+  "clips": [
+    {
+      "id": "bridge",
+      "type": "image",
+      "source": "assets/scene_bridge.jpg",
+      "duration": 4.0,
+      "transition_in": {
+        "type": "fade",
+        "duration": 0.5
+      },
+      "ken_burns": {
+        "from": {
+          "zoom": 1.0,
+          "x": 0.5,
+          "y": 0.5
+        },
+        "to": {
+          "zoom": 1.18,
+          "x": 0.58,
+          "y": 0.56
+        },
+        "easing": "ease-in-out"
+      },
+      "titles": [
+        {
+          "text": "Dusk bridge sweep",
+          "position": "lower-third",
+          "start": 0.5,
+          "end": 3.4
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "type": "image",
+      "source": "assets/scene_wall.jpg",
+      "duration": 4.0,
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 0.6
+      },
+      "ken_burns": {
+        "from": {
+          "zoom": 1.06,
+          "x": 0.35,
+          "y": 0.25
+        },
+        "to": {
+          "zoom": 1.3,
+          "x": 0.62,
+          "y": 0.7
+        },
+        "easing": "ease-out"
+      },
+      "titles": [
+        {
+          "text": "0.5 mm crack · grade B",
+          "position": "top",
+          "start": 0.6,
+          "end": 3.2,
+          "size": 48
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "type": "gradient",
+      "colors": [
+        "#0B1220",
+        "#1E3A5F",
+        "#0EA5E9"
+      ],
+      "angle": 135,
+      "duration": 3.0,
+      "transition_in": {
+        "type": "wipe",
+        "duration": 0.5,
+        "direction": "right"
+      },
+      "titles": [
+        {
+          "text": "GSD 0.25 mm/px\nGrade B ±0.10 mm",
+          "position": "center",
+          "subtext": "measured, not guessed",
+          "start": 0.5,
+          "end": 2.6
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.6,
+      "end": 3.4,
+      "text": "교량 하부와 외벽을 드론으로 점검합니다."
+    },
+    {
+      "start": 3.8,
+      "end": 7.2,
+      "text": "균열 폭은 보정값과 신뢰구간을 함께 적습니다."
+    },
+    {
+      "start": 7.3,
+      "end": 10.2,
+      "text": "모든 수치는 감사 로그와 함께 재현됩니다."
+    }
+  ],
+  "endcard": {
+    "duration": 2.5,
+    "title": "DRONE INSPECTION",
+    "subtitle": "bridge · facade · crack metrology",
+    "cta": "your.link/contact",
+    "logo": "assets/logo.png",
+    "transition_in": {
+      "type": "fade",
+      "duration": 0.4
+    }
+  },
+  "audio": {
+    "bgm": "assets/bgm.wav",
+    "volume": 0.8,
+    "fade_in": 0.6,
+    "fade_out": 1.2,
+    "loop": true
+  }
+}
